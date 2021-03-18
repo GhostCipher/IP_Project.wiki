@@ -1,5 +1,5 @@
 
-# Project Title: Minecraft Map Hub
+#Minecraft Map Hub
 
 ## Main Idea
 This website will allow users to upload maps to a central database where other users can view and download those maps. The website will allow users to rate these maps, comment on other’s maps, and include descriptions or pictures. Other features will consist of user accounts with roles based on how much they have participated (number of uploads, comments, maps rated), statistics for specific maps (times downloaded, average rating, etc.), and a basic search function. As most of the content on this website will be user-generated, an appealing UI is of paramount importance to garner users. Still, efficient moderation and administration tools will also be required.-
